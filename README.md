@@ -1,6 +1,6 @@
 # Ashier
 
-Ashier pairs a low-contrast grayscale palette with slate-blue text selection. Foot and Firefox use `#526A82` for the selection background. Firefox picks up the palette through [Omafox](https://github.com/cover/omafox).
+Ashier pairs a low-contrast grayscale palette with pink text selection. Foot and Firefox use `#EF89D9` for the selection background. Firefox picks up the palette through [Omafox](https://github.com/cover/omafox).
 
 ![Ashier Page Up wallpaper](backgrounds/capsBW3dark_4k-pageup_goodTwo_8bpc.png)
 

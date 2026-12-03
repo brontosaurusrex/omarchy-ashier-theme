@@ -21,7 +21,7 @@ colors:
   input_rule: "#525252"
   response_border: "#585858"
   shell_dollar: "#585858"
-  selection_bg: "#222e3b"
+  selection_bg: "#362833"
   session_label: "#585858"
   session_border: "#525252"
   status_bar_bg: "#161616"

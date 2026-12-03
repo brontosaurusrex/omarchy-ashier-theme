@@ -6,8 +6,8 @@
 mode = "dark"
 
 accent = "#585858"
-selection = "#526a82"
-selection_foreground = "#f2f4f7"
+selection = "#ef89d9"
+selection_foreground = "#1a1a1a"
 muted = "#525252"
 
 background = "#1a1a1a"

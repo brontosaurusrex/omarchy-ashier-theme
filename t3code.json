@@ -18,7 +18,7 @@
     "sidebarBorder": "#525252",
     "sidebarRowHover": "#202020",
     "sidebarRowActive": "#222222",
-    "sidebarRowSelected": "#222e3b",
+    "sidebarRowSelected": "#362833",
 
     "error": "#8e8e8e",
     "warning": "#959595",
@@ -29,7 +29,7 @@
     "terminalBackground": "#1a1a1a",
     "terminalForeground": "#959595",
     "terminalCursor": "#959595",
-    "terminalSelection": "#222e3b",
+    "terminalSelection": "#362833",
     "terminalScrollbar": "#525252",
     "terminalScrollbarHover": "#929292"
   }

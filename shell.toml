@@ -220,7 +220,7 @@ border-active    = "hyprland.active-border"
 border-error     = "#777777"
 border-alpha     = 1.0
 # selection is the text-selection tint inside the input field.
-selection        = "#222e3b"
+selection        = "#362833"
 selection-alpha  = 1.0
 
 [image-picker]

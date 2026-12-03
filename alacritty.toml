@@ -23,8 +23,8 @@ foreground = "#1a1a1a"
 background = "#959595"
 
 [colors.selection]
-text = "#f2f4f7"
-background = "#526a82"
+text = "#1a1a1a"
+background = "#ef89d9"
 
 [colors.normal]
 black = "#1a1a1a"
