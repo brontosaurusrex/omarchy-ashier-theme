@@ -1,0 +1,37 @@
+# Color Mixer exported theme
+# color-mixer-parent: ash
+# color-mixer-label: Ashier
+# color-mixer-settings: {"hue":0,"saturation":0.287,"vibrance":-0.002,"brightness":0.871,"maximum":0.586,"contrast":0.89,"colorize":0,"tint":70,"gamma":1,"temperature":0.002,"curves":{"rgb":[[0,0],[1,1]],"red":[[0,0],[1,1]],"green":[[0,0],[1,1]],"blue":[[0,0],[1,1]]},"fxDither":0,"fxVignette":0,"fxVignetteSoftness":0.6,"secondaryEnabled":0,"secondaryColor":1,"secondaryHue":0,"secondaryWidth":25,"secondarySoftness":0.25,"secondaryMinSat":0.1,"secondaryLuma":0,"secondaryLow":0,"secondaryHigh":1,"secondaryHueShift":0,"secondarySaturation":1,"secondaryBrightness":1,"secondary2Enabled":0,"secondary2Color":1,"secondary2Hue":0,"secondary2Width":25,"secondary2Softness":0.25,"secondary2MinSat":0.1,"secondary2Luma":0,"secondary2Low":0,"secondary2High":1,"secondary2HueShift":0,"secondary2Saturation":1,"secondary2Brightness":1,"secondary3Enabled":0,"secondary3Color":1,"secondary3Hue":0,"secondary3Width":25,"secondary3Softness":0.25,"secondary3MinSat":0.1,"secondary3Luma":0,"secondary3Low":0,"secondary3High":1,"secondary3HueShift":0,"secondary3Saturation":1,"secondary3Brightness":1,"secondary4Enabled":0,"secondary4Color":1,"secondary4Hue":0,"secondary4Width":25,"secondary4Softness":0.25,"secondary4MinSat":0.1,"secondary4Luma":0,"secondary4Low":0,"secondary4High":1,"secondary4HueShift":0,"secondary4Saturation":1,"secondary4Brightness":1,"secondary5Enabled":0,"secondary5Color":1,"secondary5Hue":0,"secondary5Width":25,"secondary5Softness":0.25,"secondary5MinSat":0.1,"secondary5Luma":0,"secondary5Low":0,"secondary5High":1,"secondary5HueShift":0,"secondary5Saturation":1,"secondary5Brightness":1}
+
+mode = "dark"
+
+accent = "#585858"
+selection = "#526a82"
+selection_foreground = "#f2f4f7"
+muted = "#525252"
+
+background = "#1a1a1a"
+dark_background = "#161616"
+darker_background = "#121212"
+lighter_background = "#262626"
+
+foreground = "#959595"
+dark_foreground = "#929292"
+light_foreground = "#959595"
+bright_foreground = "#959595"
+
+red = "#777777"
+yellow = "#878787"
+orange = "#7f7f7f"
+green = "#686868"
+cyan = "#686868"
+blue = "#585858"
+magenta = "#777777"
+brown = "#4d4d4d"
+
+bright_red = "#878787"
+bright_yellow = "#959595"
+bright_green = "#686868"
+bright_cyan = "#878787"
+bright_blue = "#585858"
+bright_magenta = "#777777"
