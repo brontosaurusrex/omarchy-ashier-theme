@@ -2,18 +2,13 @@
 
 Ashier pairs a low-contrast grayscale palette with pink text selection. Foot and Firefox use `#EF89D9` for the selection background. Firefox picks up the palette through [Omafox](https://github.com/cover/omafox).
 
-![Ashier Page Up wallpaper](backgrounds/capsBW3dark_4k-pageup_goodTwo_8bpc.png)
+![Ashier preview](backgrounds/caps01.png)
 
 ## Install
 
 ```sh
 omarchy theme install https://github.com/brontosaurusrex/omarchy-ashier-theme.git
 ```
-
-Use `omarchy theme bg-switcher` to choose between the two 4K wallpapers.
-
-- [Page Up](backgrounds/capsBW3dark_4k-pageup_goodTwo_8bpc.png)
-- [Esc](backgrounds/capsBW3dark_4k-repaired-esc-90pct_goodOne_8bpc.png)
 
 ## Credits
 
